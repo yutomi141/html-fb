@@ -1,0 +1,10 @@
+/* 外側のページ（左に元のページを入れた枠、右に指摘の欄）の見た目 */
+:root { --ground: #ffffff; --wash: #f3f5f9; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--wash); }
+#stage { position: fixed; top: 0; left: 0; }
+#page {
+  display: block;
+  border: 0;
+  background: var(--ground);
+  transform-origin: 0 0;
+}

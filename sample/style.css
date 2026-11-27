@@ -1,0 +1,15 @@
+body{font-family:"Hiragino Sans",sans-serif;margin:0;color:#222;line-height:1.9}
+main{max-width:760px;margin:40px auto;padding:0 24px}
+.search{background:#eef;padding:10px 14px;border-radius:20px;margin-bottom:14px}
+.title{font-size:22px;margin-bottom:10px}
+table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:6px 14px}
+.drive{display:grid;grid-template-columns:210px minmax(0,1fr);border:1px solid #99a;max-width:620px;font-size:14px;line-height:1.6}
+.drive-side{padding:14px 12px;background:#f6f8fc;border-right:1px solid #dde2ea}
+.drive-new{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:14px;background:#fff;box-shadow:0 0 0 2px #d93025,0 2px 6px rgba(0,0,0,.15);font-weight:700}
+.drive-menu{list-style:none;margin:10px 0 0;padding:6px 0;background:#fff;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.drive-menu li{display:flex;align-items:center;gap:8px;padding:7px 12px}
+.drive-menu .is-target{box-shadow:inset 0 0 0 2px #d93025;font-weight:700}
+.step{flex:none;width:20px;height:20px;border-radius:50%;background:#d93025;color:#fff;font-size:12px;font-weight:700;line-height:20px;text-align:center}
+.drive-main{padding:14px 16px}
+.drive-row{padding:8px 4px;border-top:1px solid #e6e9ef;color:#555}
+figure{margin:20px 0}figcaption{margin-top:8px;font-size:14px;color:#444}

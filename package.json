@@ -1,0 +1,16 @@
+{
+  "name": "html-fb",
+  "version": "0.1.0",
+  "description": "HTML への指摘をブラウザで書き、待ち受けている Claude Code に届ける",
+  "type": "module",
+  "bin": {
+    "html-fb": "./html-fb.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true
+}
