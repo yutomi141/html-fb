@@ -172,8 +172,9 @@ html-fb/
 ├── sample/           # 動作確認用の見本のページ
 ├── test/
 │   └── test.mjs      # テスト
-└── docs/
-    └── screenshot.png
+├── docs/
+│   └── screenshot.png
+└── LICENSE
 ```
 
 ## テスト
@@ -181,3 +182,7 @@ html-fb/
 ```bash
 npm test
 ```
+
+## ライセンス
+
+[MIT License](LICENSE) です。
